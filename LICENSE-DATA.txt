@@ -1,0 +1,4 @@
+The files in the folders data and docs are copyright (c) 2026 Mohammad Jadidi and are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+Summary and full legal text: https://creativecommons.org/licenses/by/4.0/

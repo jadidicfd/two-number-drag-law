@@ -1,0 +1,5 @@
+Unnamed: 0,value
+A,+6.225 +4.627*[ln eps] -8.797*[eps] -1.001*[ln r] +0.366*[s]
+A TPMS median err,19.059148544705263
+A+tau,-1.379 +0.453*[ln(1-eps)] -1.068*[ln r] +0.464*[ln S] -2.504*[ln tau]
+A+tau TPMS median err,14.643884206497436
