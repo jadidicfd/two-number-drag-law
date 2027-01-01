@@ -2,6 +2,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.49286-b31b1b.svg)](https://arxiv.org/abs/2612.49286)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25660796.svg)](https://doi.org/10.5281/zenodo.25660796)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-dataset-ffcc4d.svg)](https://huggingface.co/datasets/m-jadidi/two-number-drag-law)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.txt)
 
@@ -129,6 +130,7 @@ The companion paper treats rotated and graded lattices, [arXiv:2612.42999](https
 
 The code (folders `code` and `examples`) is under the [MIT licence](LICENSE). The data and the figures (folders `data` and `docs`) are under
 [CC BY 4.0](LICENSE-DATA.txt). The folders `code` and `data` are identical to version 1.0.0 of the [Zenodo record](https://doi.org/10.5281/zenodo.25660796).
+The tables can also be browsed on [Hugging Face](https://huggingface.co/datasets/m-jadidi/two-number-drag-law).
 
 ## Contact
 
